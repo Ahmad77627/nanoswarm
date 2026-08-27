@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: >-
+  nanoswarm: a reproducible model for the perfusion-limited dose ceiling
+  in magnetic drug targeting
+message: >-
+  If you use this software, please cite both the software and the
+  accompanying paper.
+type: software
+authors:
+  - family-names: Alhwarat
+    given-names: A.
+    affiliation: Faculty of Medicine, Mutah University, Al-Karak, Jordan
+  - family-names: Alhasanat
+    given-names: L. A.
+    affiliation: Faculty of Medicine, Mutah University, Al-Karak, Jordan
+  - family-names: Hassanat
+    given-names: A.
+    affiliation: >-
+      Faculty of Information Technology, Mutah University, Al-Karak, Jordan
+    email: ahmad.hassanat@gmail.com
+abstract: >-
+  Computes the perfusion-limited ceiling on the payload deliverable to a
+  stenosed microvessel by magnetic drug targeting, and demonstrates that
+  the local ceiling is independent of capture efficiency. Every numerical
+  value in the accompanying paper is produced by this package; nothing is
+  entered by hand.
+keywords:
+  - magnetic drug targeting
+  - magnetophoresis
+  - microcirculation
+  - stenosis
+  - dose limits
+  - sensitivity analysis
+  - reproducible research
+license: MIT
+version: 3.7.0
+date-released: '2026-08-27'
